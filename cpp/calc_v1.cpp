@@ -12,8 +12,12 @@ void  mul(int a, int b){
    std::cout << result << std :: endl;
 }
 void division(int a, int b){
-   int result = a/b;
+    if (b=0){
+    int result =0;}
+    else {
+        int result = a/b;
    std::cout << result << std :: endl;
+}
 }
 void Mod(int a, int b){
    int result = a%b;
