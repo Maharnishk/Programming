@@ -1,5 +1,5 @@
 
-#pragma once 
+#pragma once //only include once
 static void Log(const char* message);
 /*
 instaed of static we can also use inline
